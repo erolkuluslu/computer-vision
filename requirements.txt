@@ -1,0 +1,9 @@
+# ECE531 Computer Vision — assignment / notebook environment
+# Python 3.11+ recommended (3.14+ tested locally)
+
+opencv-python-headless>=4.8.0
+numpy>=1.24.0
+scipy>=1.11.0
+scikit-image>=0.22.0
+matplotlib>=3.7.0
+python-docx>=1.1.0

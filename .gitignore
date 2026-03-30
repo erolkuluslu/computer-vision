@@ -1,0 +1,36 @@
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Assignment artifacts (regenerate locally from the notebook)
+dataset/
+figures/
+
+# Local duplicate / scratch folder (same notebook + figures copied)
+homework/
+
+# Optional: generated DOCX next to sources (uncomment if you regenerate often)
+# *.docx
+
+# Large or personal exports kept out of version control by default
+# (uncomment if you prefer not to track binary submissions)
+# *.pdf
